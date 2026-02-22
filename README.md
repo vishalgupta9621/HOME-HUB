@@ -103,7 +103,7 @@ Confirm Booking
 
 ⚙ Installation & Setup
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/home-hub.git
+git clone <this file repo link>
 cd home-hub
 🗄 Backend Setup (Spring Boot)
 Configure PostgreSQL in application.properties
